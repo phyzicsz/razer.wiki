@@ -5,3 +5,8 @@ To get the Intel Wireless AC 9560 card working:
 `sudo apt-get update`
 
 `sudo apt-get install backport-iwlwifi-dkms`
+
+To "fix" sleep issue (/etc/default/grub):
+
+GRUB_CMDLINE_LINUX="button.lid_init_state=open"
+
