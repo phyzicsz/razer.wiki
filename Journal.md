@@ -8,5 +8,5 @@ To get the Intel Wireless AC 9560 card working:
 
 To "fix" sleep issue (/etc/default/grub):
 
-GRUB_CMDLINE_LINUX="button.lid_init_state=open"
+GRUB_CMDLINE_LINUX="button.lid_init_state=open" (dont forget to sudo update-grub)
 
